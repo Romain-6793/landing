@@ -1,0 +1,33 @@
+.hero {
+    background-image: url("../../images/background.png");
+    background-size: cover;
+    background-position: center;
+    padding: 200px 0;
+}
+
+.hero-container {
+    width: 900px;
+    margin: auto;
+}
+
+.hero h1 {
+    color: white;    
+}
+
+.hero p {
+    color: white;
+    opacity: .7;
+    font-size: 20px;
+}
+
+.cta {
+    display: inline-block;
+    background-color: #59D2FE;
+    padding: 16px 36px;
+    border-radius: 50px;
+    color: white;
+}
+
+.cta:hover {
+    background-color: #4A8FE7;
+}

@@ -1,0 +1,22 @@
+.footer {
+  text-align: center;
+  padding: 60px;
+  background-color: #2c2b2b;
+}
+
+.link-icon {
+    color: #44E5E7;
+}
+
+.link-icon:hover {
+    color: #73FBD3;
+}
+
+.message-icon {
+    color: red;
+}
+
+.footer p {
+    color:white;
+    opacity: .7;
+}
